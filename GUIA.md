@@ -69,7 +69,7 @@ Sustituye `mornye` por el identificador de Mornye que devuelva `playerctl` (el s
 ## 5. Ver en tema claro, oscuro y en móvil
 
 1. Abre [Settings → Appearance](https://github.com/settings/appearance) y prueba **Light** y **Dark** por separado. Vuelve a [tu perfil](https://github.com/camxz7) tras cada cambio. GitHub controla el fondo alrededor del README; el fondo negro está dentro del SVG y se conserva en ambos temas.
-2. En el perfil, revisa que el encabezado cargue, que **Ver letra** abra y que las líneas de `/ stack` no se corten en la vista móvil. Comprueba que los dos enlaces de NEXA están marcados como privados.
+2. En el perfil, revisa que el encabezado cargue, que **Ver letra** abra y que la lista de tecnologías se lea bien en la vista móvil. Comprueba que los dos enlaces de NEXA están marcados como privados.
 3. Los dos SVG son estáticos. Sus fondos negros se conservan aunque cambies el tema de GitHub.
 4. Para revisar cambios en los scripts sin Spotify ni Mornye: `node --test scripts/profile-cards.test.mjs`. Un resultado local no confirma que una cuenta esté vinculada.
 
