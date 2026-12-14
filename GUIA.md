@@ -8,6 +8,7 @@ El perfil ya está publicado en [camxz7](https://github.com/camxz7). Edita únic
 | --- | --- |
 | `README.md` | Canción, letra, presentación y enlaces. Edita en `main` y revisa la pestaña Preview antes de guardar. |
 | `assets/terminal.svg` | Encabezado, máscara y cursor. Si no quieres animación, elimina la regla de `.cursor`; el cursor seguirá visible. El dibujo no carga recursos de terceros. |
+| `assets/audio-log.svg` | Cabecera estática de audio. El nombre de la canción se edita solo en el README. |
 | `GUIA.md` | Estas instrucciones. |
 | `.github/workflows/spotify.yml` | Flujo manual de Spotify. Ya existe y no hay que tocarlo para editar la canción manual. |
 | `scripts/spotify-auth.mjs` y `scripts/profile-cards.mjs` | Autorización local de Spotify y generación opcional de las dos tarjetas musicales. |
@@ -15,7 +16,7 @@ El perfil ya está publicado en [camxz7](https://github.com/camxz7). Edita únic
 
 ## 2. Cambiar la canción y la letra
 
-En `README.md`, busca `Pista seleccionada`. Cambia solo las líneas `pista:` y `artista:` del bloque de texto. Abre el bloque `<details>` y sustituye el marcador dentro de `text` por el extracto o la letra autorizada. Conserva los delimitadores y las líneas en blanco. Si no tienes permiso para publicar una letra, enlaza su fuente autorizada. El botón **Ver letra** la pliega, pero no la hace privada. No borres los comentarios `SPOTIFY:START/END` y `MORNYE:START/END`: los scripts los usan para cambiar únicamente su sección.
+En `README.md`, busca `Pista seleccionada`. Cambia las líneas `pista:` y `artista:` del bloque `audio.log`. Para poner un enlace directo de escucha, sustituye el comentario que empieza con `Opcional:` por un enlace Markdown: texto `Escuchar pista` entre corchetes, seguido de la URL oficial de la canción entre paréntesis. Si no tienes una URL, deja el comentario como está: no se muestra en el perfil. Abre el bloque `<details>` y sustituye el marcador dentro de `text` por el extracto o la letra autorizada. Conserva los delimitadores y las líneas en blanco. Si no tienes permiso para publicar una letra, enlaza su fuente autorizada. El botón **Ver letra** la pliega, pero no la hace privada. No borres los comentarios `SPOTIFY:START/END` y `MORNYE:START/END`: los scripts los usan para cambiar únicamente su sección.
 
 ## 3. Spotify, opcional y desactivado
 

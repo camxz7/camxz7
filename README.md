@@ -32,13 +32,18 @@ QR, encuestas nativas y comandos para participar en grupos. Las llamadas siguen 
 
 ## / audio
 
+![audio.log / Pista seleccionada](assets/audio-log.svg)
+
 ### Pista seleccionada
 
 ~~~text
-fuente: manual
-pista:  [COMPLETAR: título]
+$ cat audio.log
+pista:   [COMPLETAR: título]
 artista: [COMPLETAR: artista]
+fuente:  selección manual
 ~~~
+
+<!-- Opcional: inserta aquí el enlace directo con el texto «Escuchar pista». -->
 
 <details>
 <summary>Ver letra</summary>
