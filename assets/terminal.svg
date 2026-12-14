@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="150" viewBox="0 0 720 150" role="img" aria-labelledby="title desc">
+  <title id="title">camxz7 / SYSTEM ONLINE</title>
+  <desc id="desc">Software development, automation and Linux</desc>
+  <rect x="1" y="1" width="718" height="148" rx="12" fill="#09090B" stroke="#44464F" stroke-width="2"/>
+  <path d="M16 42H704" stroke="#373740"/>
+  <circle cx="26" cy="22" r="4" fill="#FF1E42"/>
+  <circle cx="41" cy="22" r="4" fill="#71717A"/>
+  <circle cx="56" cy="22" r="4" fill="#22C55E"/>
+  <g font-family="ui-monospace, Consolas, monospace">
+    <text x="76" y="27" fill="#B4B4BE" font-size="14">camxz7@workstation:~</text>
+    <text x="25" y="89" fill="#FAFAFA" font-size="32" font-weight="700">camxz7</text>
+    <text x="162" y="88" fill="#FF1E42" font-size="23">// SYSTEM ONLINE</text>
+    <text x="26" y="122" fill="#C5C5CE" font-size="17">SOFTWARE DEVELOPMENT  /  AUTOMATION  /  LINUX</text>
+  </g>
+</svg>

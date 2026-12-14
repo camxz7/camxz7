@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="570" height="152" viewBox="0 0 570 152" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub public activity snapshot · 2026-12-14</title>
+  <desc id="desc">1 public repository, 0 followers, and 1 following</desc>
+  <rect x="1" y="1" width="568" height="150" rx="11" fill="#0D1117" stroke="#4B515B" stroke-width="2"/>
+  <path d="M23 49H547" stroke="#3A424C"/>
+  <g font-family="ui-monospace, Consolas, monospace">
+    <text x="24" y="33" fill="#FF5371" font-size="16">GITHUB / PUBLIC METRICS</text>
+    <text x="24" y="88" fill="#FAFAFA" font-size="27" font-weight="700">1</text>
+    <text x="231" y="88" fill="#FAFAFA" font-size="27" font-weight="700">0</text>
+    <text x="425" y="88" fill="#FAFAFA" font-size="27" font-weight="700">1</text>
+    <g fill="#C5CDD8" font-size="12">
+      <text x="24" y="113">PUBLIC REPOSITORIES</text>
+      <text x="231" y="113">FOLLOWERS</text>
+      <text x="425" y="113">FOLLOWING</text>
+      <text x="24" y="137">SNAPSHOT / 2026-12-14</text>
+    </g>
+  </g>
+</svg>
