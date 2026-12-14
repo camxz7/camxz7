@@ -1,86 +1,68 @@
-# camxz7 // SYSTEM ONLINE
+# camxz7
 
-![Terminal header: camxz7, system online](assets/terminal.svg)
+![Máscara geométrica sobre una terminal negra. camxz7 / Camilo.](assets/terminal.svg)
 
 ~~~console
-camxz7@workstation:~$ whoami
-Camilo / camxz7
-camxz7@workstation:~$ uname -a
-GNU/Linux | development environment
-camxz7@workstation:~$ cat /etc/fsociety.motd
-Build with purpose. Automate the repetitive.
-Privacy by design. Keep the code clean.
+$ whoami
+camxz7 / Camilo
+
+$ cat /etc/camxz7/notes
+Automatizo lo repetitivo. Divido el sistema en piezas que se puedan probar.
+Trabajo en Linux y dejo escrito cómo levantar, mantener y corregir lo que hago.
 ~~~
 
-Software development, automation, and Linux. I build modular tools that take repetitive work out of the way and keep the details that matter under the user's control.
-
-## 01 / Stack & environment
-
-| Layer | Tools |
-| :--- | :--- |
-| Development | JavaScript · Node.js · REST APIs |
-| Shell & systems | Bash · Shell Scripting · GNU/Linux · Kali Linux · Termux |
-| Messaging & media | Baileys · FFmpeg · yt-dlp |
-| AI integrations | Groq · Gemini · Grok · GLM |
-| Workflow & deployment | Git · GitHub · VS Code / CLI · Render · Vercel |
-
-## 02 / Projects
-
-> **`[STABLE]` NEXA 5.0.0**  
-> Modular WhatsApp automation: group administration, media processing, interactive tools, AI provider integrations, and operational diagnostics.  
-> [Repository](https://github.com/camxz7/NEXA-5.0.0) · *Private; access required.*
-
-> **`[IN DEVELOPMENT]` NEXA 5.5.0**  
-> The next iteration expands group interaction, improves AI integrations, and explores audio and video tooling. Each new command is tested before it goes into the project.  
-> [Repository](https://github.com/camxz7/NEXA-5.5.0) · *Private; access required.*
-
-## 03 / GitHub activity
-
-<details>
-<summary>Public GitHub snapshot</summary>
-
-![Snapshot: 1 public repository, 0 followers, 1 following on 2026-12-14](assets/github.svg)
-
-[View current public activity](https://github.com/camxz7?tab=repositories). The card is a local snapshot, includes this profile repository, excludes private work, and stays visible if an external stats service is down.
-
-</details>
-
-## 04 / Selected track
+## / stack
 
 ~~~text
-SOURCE  :: MANUAL SELECTION
-TRACK   :: [COMPLETAR: título de la canción]
-ARTIST  :: [COMPLETAR: artista]
+runtime   JavaScript · Node.js · APIs REST
+shell     Bash · GNU/Linux · Kali Linux · Termux
+bots      Baileys
+media     FFmpeg · yt-dlp
+modelos   Groq · Gemini · Grok · GLM
+entrega   Git · GitHub · Render · Vercel
+~~~
+
+## / nexa
+
+**[NEXA 5.0.0](https://github.com/camxz7/NEXA-5.0.0)** `[BASE ESTABLE]`  
+Automatización para WhatsApp: administración de grupos, multimedia, IA y diagnóstico. Repositorio privado.
+
+**[NEXA 5.5.0](https://github.com/camxz7/NEXA-5.5.0)** `[EN DESARROLLO]`  
+QR, encuestas nativas y comandos para participar en grupos. Las llamadas siguen en piloto: aún no están integradas en el bot. Repositorio privado.
+
+## / audio
+
+### Pista seleccionada
+
+~~~text
+fuente: manual
+pista:  [COMPLETAR: título]
+artista: [COMPLETAR: artista]
 ~~~
 
 <details>
-<summary>Lyrics / Letra</summary>
+<summary>Ver letra</summary>
 
 ~~~text
-[COMPLETAR: letra propia, de dominio público o autorizada para publicar]
+[COMPLETAR: extracto o letra propia, de dominio público o autorizada]
 ~~~
 
 </details>
 
-## 05 / Spotify
+### Mornye
 
-<!-- SPOTIFY:START -->
-> **Spotify · Listening status off**  
-> See my manually selected track above.
-<!-- SPOTIFY:END -->
-
-## 06 / Mornye
-
-**[Mornye](https://github.com/mornyeapp/Mornye) · Local audio library**  
-An open-source Flutter + Rust player for organizing and listening to music. My Linux setup can publish a handpicked snapshot from MPRIS; it doesn't expose library paths or listening history.
+[Mornye](https://github.com/mornyeapp/Mornye) es un reproductor libre en Flutter + Rust, con biblioteca local, fuentes de red y extensiones. En Linux puedo elegir una pista a través de MPRIS / `playerctl` y publicar una captura de texto. No hay una transmisión desde mi biblioteca.
 
 <!-- MORNYE:START -->
-> **Mornye · Local snapshot off**
+`MORNYE / SIN PUBLICAR`
 <!-- MORNYE:END -->
 
-## 07 / Contact
+### Spotify
 
-- [GitHub · camxz7](https://github.com/camxz7)
-- [COMPLETAR: URL de LinkedIn]
-- [COMPLETAR: URL de X/Twitter]
-- [COMPLETAR: URL del portafolio o correo profesional]
+<!-- SPOTIFY:START -->
+`SPOTIFY / DESCONECTADO`
+<!-- SPOTIFY:END -->
+
+---
+
+[Actividad pública](https://github.com/camxz7?tab=repositories) · [Guía de edición](GUIA.md)

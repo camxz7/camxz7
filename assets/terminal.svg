@@ -1,15 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="150" viewBox="0 0 720 150" role="img" aria-labelledby="title desc">
-  <title id="title">camxz7 / SYSTEM ONLINE</title>
-  <desc id="desc">Software development, automation and Linux</desc>
-  <rect x="1" y="1" width="718" height="148" rx="12" fill="#09090B" stroke="#44464F" stroke-width="2"/>
-  <path d="M16 42H704" stroke="#373740"/>
-  <circle cx="26" cy="22" r="4" fill="#FF1E42"/>
-  <circle cx="41" cy="22" r="4" fill="#71717A"/>
-  <circle cx="56" cy="22" r="4" fill="#22C55E"/>
-  <g font-family="ui-monospace, Consolas, monospace">
-    <text x="76" y="27" fill="#B4B4BE" font-size="14">camxz7@workstation:~</text>
-    <text x="25" y="89" fill="#FAFAFA" font-size="32" font-weight="700">camxz7</text>
-    <text x="162" y="88" fill="#FF1E42" font-size="23">// SYSTEM ONLINE</text>
-    <text x="26" y="122" fill="#C5C5CE" font-size="17">SOFTWARE DEVELOPMENT  /  AUTOMATION  /  LINUX</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="272" viewBox="0 0 800 272" role="img" aria-labelledby="nombre descripcion">
+  <title id="nombre">camxz7 / consola local</title>
+  <desc id="descripcion">Encabezado de terminal negra con un dibujo original de una máscara geométrica y un cursor sin destellos.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor { animation: cursor 4.8s ease-in-out infinite; }
+    }
+    @keyframes cursor { 0%, 100% { opacity: .86 } 50% { opacity: .24 } }
+  </style>
+  <rect width="800" height="272" fill="#050507"/>
+  <path d="M.5.5H799.5V271.5H.5Z" fill="none" stroke="#34343A"/>
+  <path d="M25 34H775M25 235H775M492 50V220" fill="none" stroke="#303039"/>
+  <path d="M25 34H93" fill="none" stroke="#FF1E42" stroke-width="2"/>
+  <g font-family="ui-monospace,Consolas,Menlo,monospace">
+    <text x="26" y="24" font-size="12" letter-spacing="1.7" fill="#B1B1BC">TTY 01 / CONSOLA LOCAL</text>
+    <text x="773" y="24" text-anchor="end" font-size="12" letter-spacing="1.5" fill="#B1B1BC">PERFIL PÚBLICO</text>
+
+    <text x="34" y="86" font-size="17" fill="#FF1E42">$ whoami</text>
+    <text x="27" y="148" font-size="64" font-weight="700" letter-spacing="-2" fill="#F4F4F5">camxz7</text>
+    <text x="34" y="182" font-size="18" letter-spacing="2" fill="#C5C5CB">CAMILO / GNU/LINUX</text>
+    <text x="34" y="208" font-size="13" letter-spacing="1" fill="#A7A7B0">AUTOMATIZACIÓN · SISTEMAS MODULARES</text>
+
+    <text x="26" y="256" font-size="12" letter-spacing="1.3" fill="#B1B1BC">STDOUT / 00</text>
+    <rect class="cursor" x="119" y="246" width="8" height="11" fill="#22C55E"/>
+    <text x="775" y="256" text-anchor="end" font-size="12" letter-spacing="1" fill="#B1B1BC">01000011 / 01011000</text>
   </g>
+  <g fill="none" stroke="#595961">
+    <path d="M529 77V56H550M749 77V56H728M529 199V220H550M749 199V220H728"/>
+    <path d="M537 138h10m184 0h10m-102-78v8m0 141v8" stroke="#767680"/>
+  </g>
+
+  <!-- Máscara dibujada con polígonos. Sin rellenos degradados ni recursos externos. -->
+  <path d="M597 77L638 61 679 77 703 107 700 155 682 186 638 217 594 186 576 155 573 107Z"
+        fill="#09090B" stroke="#B5B5BD" stroke-width="1.7" stroke-linejoin="miter"/>
+  <path d="M638 62L680 77 703 107 700 155 682 186 638 217 649 196 667 169 671 150 666 124 651 99Z"
+        fill="#202027"/>
+  <path d="M594 93L617 80 638 76 659 80 682 93 663 89 638 91 613 89Z" fill="#797982"/>
+  <path d="M587 112L604 101 634 112 618 116 599 112 589 120ZM689 112L672 101 642 112 658 116 677 112 687 120Z"
+        fill="#D9D9DF"/>
+  <path d="M589 123L607 118 627 127 612 134 597 132ZM687 123L669 118 649 127 664 134 679 132Z"
+        fill="#050507" stroke="#65656D"/>
+  <path d="M604 119L616 122M672 119L660 122" stroke="#FF1E42" stroke-width="1.5"/>
+  <path d="M638 110L632 135 621 151 638 155 655 151 644 135Z" fill="#B7B7C0"/>
+  <path d="M638 123L645 145 638 149Z" fill="#3E3E46"/>
+  <path d="M586 141L601 158 617 165 599 153ZM690 141L675 158 659 165 677 153Z" fill="#888892"/>
+  <path d="M600 165L615 177 638 169 661 177 676 165 670 179 653 186H623L606 179Z" fill="#D5D5DB"/>
+  <path d="M614 173L628 170 638 173 648 170 662 173M625 192L638 196 651 192M631 200L638 206 645 200"
+        fill="none" stroke="#63636D" stroke-width="2"/>
+  <path d="M686 180L673 192 649 209" fill="none" stroke="#FF1E42" stroke-width="1.5"/>
 </svg>
