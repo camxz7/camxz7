@@ -1,6 +1,6 @@
 # camxz7
 
-![Máscara geométrica sobre una terminal negra. camxz7 / Camilo.](assets/terminal.svg)
+![camxz7: máscara con bigote y sombrero de copa, inspirada en fsociety](assets/fsociety-header.svg)
 
 ~~~console
 $ whoami
@@ -32,7 +32,7 @@ QR, encuestas nativas y comandos para participar en grupos. Las llamadas siguen 
 
 ## / audio
 
-![audio.log / Pista seleccionada](assets/audio-log.svg)
+![audio.log: casete en negro y rojo, lado A](assets/fsociety-audio.svg)
 
 ### Pista seleccionada
 

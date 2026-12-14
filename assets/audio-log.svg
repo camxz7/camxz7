@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="88" viewBox="0 0 800 88" role="img" aria-labelledby="title">
-  <title id="title">audio.log / Pista seleccionada</title>
-  <rect width="800" height="88" fill="#050507"/>
-  <path d="M .5 .5 H 799.5 V 87.5 H .5 Z" fill="none" stroke="#303036"/>
-  <path d="M 0 0 H 5 V 88 H 0 Z" fill="#E11D48"/>
-  <text x="28" y="54" fill="#F4F4F5" font-family="monospace" font-size="31" font-weight="700">audio.log</text>
-  <path d="M 496 44 H 551 L 567 31 L 581 57 L 605 20 L 630 66 L 651 40 L 674 48 L 691 33 L 705 44 H 767" fill="none" stroke="#E11D48" stroke-width="2" stroke-linejoin="round"/>
-</svg>
