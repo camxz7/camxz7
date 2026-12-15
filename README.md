@@ -73,9 +73,9 @@
 
 <img src="assets/audio-deck-01.svg" width="720" alt="La Oveja Negra Remix · Reboll333, Pirlo y High Galaxy Music · Original FLAC · 3:38">
 
-https://github.com/user-attachments/assets/ebb1a8d3-1def-4ab8-a378-966052103bd6
+https://github.com/user-attachments/assets/bb5b6cd1-4dba-477d-aad6-e4a3df5edd64
 
-<sub>Escucha aquí con Play. El MP4 es la copia de reproducción; el FLAC original sigue intacto.</sub>
+<sub>Pulsa Play. Si el altavoz está tachado, actívalo. El FLAC original sigue intacto.</sub>
 
 </td></tr>
 </tbody>
