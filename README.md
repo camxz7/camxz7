@@ -3,21 +3,15 @@
 </p>
 
 <p align="center">
-  <img src="assets/fsociety-camxz7.svg" alt="Dark terminal artwork with an fsociety-inspired mask" width="760">
-</p>
-
-<p align="center">
   I build automation tools on <strong>GNU/Linux</strong>, mostly for WhatsApp and the command line.
 </p>
 
-<br>
-
 <p align="center">
-  <a href="https://github.com/camxz7/NEXA-5.0.0"><img src="assets/nexa-project-card.svg" alt="Nexa, a modular WhatsApp bot with a blue-eyed pixel-art mascot" width="510"></a>
+  <strong>Nexa</strong> is my modular WhatsApp bot for group moderation, media tools, and AI commands.
 </p>
 
 <p align="center">
-  <strong>Nexa</strong> is a modular WhatsApp bot for group moderation, media, and AI commands.
+  <a href="https://github.com/camxz7/NEXA-5.0.0"><img src="assets/nexa-project-card.svg" alt="Nexa, a modular WhatsApp bot with a blue-eyed pixel-art mascot" width="510"></a>
 </p>
 
 <br>
