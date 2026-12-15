@@ -74,3 +74,7 @@ Sustituye `mornye` por el identificador de Mornye que devuelva `playerctl` (el s
 4. Para revisar cambios en los scripts sin Spotify ni Mornye: `node --test scripts/profile-cards.test.mjs`. Un resultado local no confirma que una cuenta esté vinculada.
 
 Referencias: [README de perfil de GitHub](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme), [Playerctl](https://github.com/altdesktop/playerctl) y [Mornye](https://github.com/mornyeapp/Mornye).
+
+## Serpiente de contribuciones
+
+GitHub Actions genera `assets/contribution-snake.svg` con [Platane/snk](https://github.com/Platane/snk). Usa el calendario de GitHub de `camxz7`, no necesita credenciales personales y solo publica el SVG. Se actualiza una vez al día. Para actualizarla a mano: **Actions → Actualizar serpiente de contribuciones → Run workflow**. La paleta negro/rojo se configura en `.github/workflows/contribution-snake.yml`.

@@ -17,11 +17,17 @@ Los dos repositorios son privados.
 
 ## `$ cat stack.txt`
 
-- **Código:** JavaScript · Node.js · Bash · APIs REST
-- **Entorno:** GNU/Linux · Kali Linux · Termux
+- **Lenguajes:** Python · JavaScript · Java · C++ · Bash
+- **Runtime, datos y APIs:** Node.js · JSON · APIs REST
+- **Sistemas y móvil:** GNU/Linux · Kali Linux · Termux · Android (APK) · iOS
+- **Editores e IDE:** Visual Studio Code · Android Studio
 - **WhatsApp y audio:** Baileys · FFmpeg · yt-dlp
 - **IA:** Groq · Gemini · Grok · GLM
 - **Control de versiones y despliegue:** Git · GitHub · Render · Vercel
+
+## `$ git activity`
+
+[![Serpiente roja recorriendo el calendario de contribuciones de camxz7](assets/contribution-snake.svg)](https://github.com/camxz7#contribution-graph)
 
 ## / audio
 
