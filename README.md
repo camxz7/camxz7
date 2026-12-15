@@ -25,9 +25,26 @@ Los dos repositorios son privados.
 - **IA:** Groq · Gemini · Grok · GLM
 - **Control de versiones y despliegue:** Git · GitHub · Render · Vercel
 
+<p align="center">
+  <img src="assets/stack/python.svg" alt="Python" title="Python" width="44" height="44">
+  <img src="assets/stack/linux.svg" alt="Linux" title="Linux" width="44" height="44">
+  <img src="assets/stack/javascript.svg" alt="JavaScript" title="JavaScript" width="44" height="44">
+  <img src="assets/stack/java.svg" alt="Java" title="Java" width="44" height="44">
+  <img src="assets/stack/json.svg" alt="JSON" title="JSON" width="44" height="44">
+  <img src="assets/stack/cpp.svg" alt="C++" title="C++" width="44" height="44">
+  <img src="assets/stack/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44">
+  <img src="assets/stack/androidstudio.svg" alt="Android Studio" title="Android Studio" width="44" height="44">
+  <img src="assets/stack/ios.svg" alt="iOS" title="iOS" width="44" height="44">
+  <img src="assets/stack/apk.svg" alt="APK de Android" title="APK de Android" width="44" height="44">
+  <img src="assets/stack/bash.svg" alt="Bash" title="Bash" width="44" height="44">
+  <img src="assets/stack/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
+  <img src="assets/stack/git.svg" alt="Git" title="Git" width="44" height="44">
+  <img src="assets/stack/github.svg" alt="GitHub" title="GitHub" width="44" height="44">
+</p>
+
 ## `$ git activity`
 
-[![Serpiente roja recorriendo el calendario de contribuciones de camxz7](assets/contribution-snake.svg)](https://github.com/camxz7#contribution-graph)
+[![Serpiente verde recorriendo el calendario de contribuciones de camxz7](assets/contribution-snake.svg)](https://github.com/camxz7#contribution-graph)
 
 ## / audio
 

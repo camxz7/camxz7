@@ -75,6 +75,8 @@ Sustituye `mornye` por el identificador de Mornye que devuelva `playerctl` (el s
 
 Referencias: [README de perfil de GitHub](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme), [Playerctl](https://github.com/altdesktop/playerctl) y [Mornye](https://github.com/mornyeapp/Mornye).
 
+Los iconos de `assets/stack/` se muestran encima de la serpiente. Los iconos de [Skill Icons](https://github.com/tandpfun/skill-icons/tree/7f7e691e71aec64e8354bf697835e009d1ad80f8) se guardan en el repositorio con su [licencia MIT](assets/stack/LICENSE-skill-icons.txt). Las insignias JSON, iOS y APK son locales.
+
 ## Serpiente de contribuciones
 
-GitHub Actions genera `assets/contribution-snake.svg` con [Platane/snk](https://github.com/Platane/snk). Usa el calendario de GitHub de `camxz7`, no necesita credenciales personales y solo publica el SVG. Se actualiza una vez al día. Para actualizarla a mano: **Actions → Actualizar serpiente de contribuciones → Run workflow**. La paleta negro/rojo se configura en `.github/workflows/contribution-snake.yml`.
+GitHub Actions genera `assets/contribution-snake.svg` con [Platane/snk](https://github.com/Platane/snk). Usa el calendario de GitHub de `camxz7`, no necesita credenciales personales y solo publica el SVG. Se actualiza una vez al día. Para actualizarla a mano: **Actions → Actualizar serpiente de contribuciones → Run workflow**. La paleta verde se configura en `.github/workflows/contribution-snake.yml`.
