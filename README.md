@@ -73,19 +73,17 @@
 
 ~~~text
 $ cat audio.log
-pista:   [COMPLETAR: título]
-artista: [COMPLETAR: artista]
+pista:   LA OVEJA NEGRA REMIX 🐑⚫️
+artista: Reboll333, Pirlo
 fuente:  selección manual
 ~~~
 
-<!-- Opcional: inserta aquí el enlace directo con el texto «Escuchar pista». -->
+[Escuchar en YouTube · video oficial](https://www.youtube.com/watch?v=ufPyKCENHYY)
 
 <details>
 <summary>Ver letra</summary>
 
-~~~text
-[COMPLETAR: extracto o letra propia, de dominio público o autorizada]
-~~~
+[Video con letra en YouTube](https://www.youtube.com/watch?v=NkX9-s_x9Uo) · Transcripción no oficial.
 
 </details>
 
