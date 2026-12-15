@@ -51,6 +51,6 @@
 <br>
 
 <p align="center">
-  <a href="https://github.com/camxz7?tab=repositories"><img src="assets/badge-repositories.svg" alt="Browse my repositories" width="220" height="29"></a>
-  <a href="https://www.tiktok.com/@milooo2012"><img src="assets/badge-tiktok.svg" alt="TikTok @milooo2012" width="185" height="29"></a>
+  <a href="https://github.com/camxz7?tab=repositories"><img src="assets/footer-github-repositories.svg" alt="Browse my repositories" width="239" height="28"></a>
+  <a href="https://www.tiktok.com/@milooo2012"><img src="assets/footer-tiktok-milooo2012.svg" alt="TikTok @milooo2012" width="160" height="28"></a>
 </p>
