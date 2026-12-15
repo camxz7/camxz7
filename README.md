@@ -1,33 +1,33 @@
 <p align="center"><img src="assets/camilo-console.svg" alt="Camilo" width="232" height="60"></p>
 
 <p align="center">
-  <img src="assets/fsociety-header.svg" alt="Camilo: terminal negra con máscara fsociety" width="1000">
+  <img src="assets/fsociety-header.svg" alt="Camilo: dark terminal with an fsociety-inspired mask" width="1000">
 </p>
 
 <p align="center">
-  <strong>Camilo · Desarrollo de software y automatización</strong><br>
-  Trabajo en GNU/Linux. Construyo herramientas modulares para WhatsApp, audio y tareas repetitivas.
+  <strong>Camilo · Software Development &amp; Automation</strong><br>
+  I work on GNU/Linux and build modular tools for WhatsApp, audio, and repetitive tasks.
 </p>
 
-<h2 align="center">Proyecto principal</h2>
+<h2 align="center">Main Project</h2>
 
 <p align="center">
-  <img src="assets/nexa-showcase.svg" alt="NEXA · Bot modular para WhatsApp · Versiones 5.0.0 y 5.5.0" width="620">
-</p>
-
-<p align="center">
-  <strong><a href="https://github.com/camxz7/NEXA-5.0.0">NEXA 5.0.0</a> · Estable</strong><br>
-  Moderación de grupos, multimedia y comandos de IA.
+  <img src="assets/nexa-showcase.svg" alt="NEXA · Modular WhatsApp bot · Versions 5.0.0 and 5.5.0" width="620">
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/camxz7/NEXA-5.5.0">NEXA 5.5.0</a> · En desarrollo</strong><br>
-  QR, encuestas nativas y juegos de grupo. Las llamadas siguen en piloto.
+  <strong><a href="https://github.com/camxz7/NEXA-5.0.0">NEXA 5.0.0</a> · Stable</strong><br>
+  Group moderation, media tools, and AI commands.
 </p>
 
-<p align="center"><sub>Los dos repositorios son privados.</sub></p>
+<p align="center">
+  <strong><a href="https://github.com/camxz7/NEXA-5.5.0">NEXA 5.5.0</a> · In Development</strong><br>
+  QR codes, native polls, and group games. Calling is still in pilot.
+</p>
 
-<h2 align="center">Stack y herramientas</h2>
+<p align="center"><sub>Both repositories are private.</sub></p>
+
+<h2 align="center">Tech Stack &amp; Tools</h2>
 
 <p align="center">
   <img src="assets/stack/python.svg" alt="Python" title="Python" width="44" height="44">
@@ -39,20 +39,18 @@
   <img src="assets/stack/vscode.svg" alt="Visual Studio Code" title="Visual Studio Code" width="44" height="44">
   <img src="assets/stack/androidstudio.svg" alt="Android Studio" title="Android Studio" width="44" height="44">
   <img src="assets/stack/ios.svg" alt="iOS" title="iOS" width="44" height="44">
-  <img src="assets/stack/apk.svg" alt="APK de Android" title="APK de Android" width="44" height="44">
+  <img src="assets/stack/apk.svg" alt="Android APK" title="Android APK" width="44" height="44">
   <img src="assets/stack/bash.svg" alt="Bash" title="Bash" width="44" height="44">
   <img src="assets/stack/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
   <img src="assets/stack/git.svg" alt="Git" title="Git" width="44" height="44">
   <img src="assets/stack/github.svg" alt="GitHub" title="GitHub" width="44" height="44">
-</p>
-
-<p align="center">
-  <img src="assets/contribution-snake.svg" alt="Serpiente verde recorriendo el calendario de contribuciones de camxz7" width="880">
+  <br><br>
+  <img src="assets/contribution-snake.svg" alt="Green snake moving across camxz7’s contribution calendar" width="880">
 </p>
 
 ---
 
 <p align="center">
-  <a href="https://github.com/camxz7?tab=repositories"><strong>Ver mis repositorios</strong></a> ·
-  <a href="GUIA.md">Guía de edición</a>
+  <a href="https://github.com/camxz7?tab=repositories"><strong>Browse My Repositories</strong></a> ·
+  <a href="GUIA.md">Editing Guide</a>
 </p>

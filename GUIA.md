@@ -1,26 +1,27 @@
-# Editar el perfil camxz7
+# Editing the camxz7 profile
 
-El perfil ya está publicado en [camxz7](https://github.com/camxz7). Edita únicamente el repositorio público [camxz7/camxz7](https://github.com/camxz7/camxz7). No necesitas crear otro ni hacer públicos los repositorios de NEXA.
+The profile is live at [camxz7](https://github.com/camxz7). Make profile edits in the public [camxz7/camxz7](https://github.com/camxz7/camxz7) repository. The NEXA repositories can stay private.
 
-## 1. Archivos del perfil
+## Profile files
 
-| Archivo | Cuándo editarlo |
+| File | What it controls |
 | --- | --- |
-| `README.md` | Presentación y enlaces. Edita en `main` y revisa la pestaña Preview antes de guardar. |
-| `assets/fsociety-header.svg` | Encabezado en negro y rojo. SVG estático, sin recursos de terceros. |
-| `assets/nexa-showcase.svg` | Tarjeta central de NEXA. Los enlaces y el estado detallado de ambas versiones se editan en el README. |
-| `assets/camilo-console.svg` | Nombre en letras de píxel verdes sin fondo, con aparición progresiva; queda fijo con Reducir movimiento. |
-| `GUIA.md` | Estas instrucciones. |
+| `README.md` | Intro, project links, stack icons, and spacing. Edit on `main` and check **Preview** before committing. |
+| `assets/fsociety-header.svg` | Black and red banner. This static SVG has no external dependencies. |
+| `assets/nexa-showcase.svg` | NEXA project card. The detailed version notes and links belong in the README. |
+| `assets/camilo-console.svg` | Animated green pixel lettering. It stays static when reduced motion is enabled. |
+| `GUIA.md` | This guide. |
 
-## 2. Ver en tema claro, oscuro y en móvil
+## Preview in light mode, dark mode, and on mobile
 
-1. Abre [Settings → Appearance](https://github.com/settings/appearance) y prueba **Light** y **Dark** por separado. Vuelve a [tu perfil](https://github.com/camxz7) tras cada cambio. GitHub controla el fondo alrededor del README; el fondo negro está dentro del SVG y se conserva en ambos temas.
-2. En el perfil, revisa que el encabezado cargue y que los iconos se vean bien en la vista móvil. Comprueba que los dos enlaces de NEXA están marcados como privados.
-3. Las ilustraciones conservan su fondo negro al cambiar de tema. El título Camilo aparece letra por letra con un pequeño ascenso y luego queda fijo. Con Reducir movimiento se muestra completo desde el inicio.
-Referencia: [README de perfil de GitHub](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme).
+1. Use [Settings → Appearance](https://github.com/settings/appearance) to check **Light** and **Dark**. GitHub controls the page background; the artwork keeps its own dark palette.
+2. On the profile, check that the banner and icons load, the stack is readable on mobile, and both NEXA links are marked as private.
+3. The green contribution snake sits below the icons, without a separate heading.
 
-Los iconos de `assets/stack/` se muestran encima de la serpiente. Los iconos de [Skill Icons](https://github.com/tandpfun/skill-icons/tree/7f7e691e71aec64e8354bf697835e009d1ad80f8) se guardan en el repositorio con su [licencia MIT](assets/stack/LICENSE-skill-icons.txt). Las insignias JSON, iOS y APK son locales.
+See [GitHub’s profile README guide](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme).
 
-## Serpiente de contribuciones
+The icons in `assets/stack/` include [Skill Icons](https://github.com/tandpfun/skill-icons/tree/7f7e691e71aec64e8354bf697835e009d1ad80f8), distributed under the [MIT license](assets/stack/LICENSE-skill-icons.txt). The JSON, iOS, and APK tiles are local designs.
 
-GitHub Actions genera `assets/contribution-snake.svg` con [Platane/snk](https://github.com/Platane/snk). Usa el calendario de GitHub de `camxz7`, no necesita credenciales personales y solo publica el SVG. Se actualiza una vez al día. Para actualizarla a mano: **Actions → Actualizar serpiente de contribuciones → Run workflow**. La paleta verde se configura en `.github/workflows/contribution-snake.yml`.
+## Contribution snake
+
+GitHub Actions generates `assets/contribution-snake.svg` once a day with [Platane/snk](https://github.com/Platane/snk), using the contribution calendar for `camxz7`. It publishes only the SVG and requires no personal credentials. To run it manually, open **Actions**, select the workflow in `.github/workflows/contribution-snake.yml`, and click **Run workflow**. The same workflow file defines the green palette.

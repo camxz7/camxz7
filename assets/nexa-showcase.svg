@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="728" height="218" viewBox="0 0 728 218" role="img" aria-labelledby="t">
-  <title id="t">NEXA: bot modular para WhatsApp</title>
+  <title id="t">NEXA: modular WhatsApp bot</title>
   <defs>
     <pattern id="pcb" width="126" height="90" patternUnits="userSpaceOnUse">
       <path d="M0 12h32l16 16h33l15-15h30M0 68h42l27-27h57M16 90V48h23l18-18M96 90V67l17-16h13" fill="none" stroke="#33242a" stroke-width="1.5"/>
@@ -12,15 +12,15 @@
   <path d="M0 0h116v3H0Z" fill="#E11D48"/>
   <path d="M354 18v182" stroke="#582234"/>
   <g font-family="monospace" font-weight="700">
-    <text x="30" y="41" fill="#FF3152" font-size="15" letter-spacing="2">PROYECTO PRINCIPAL</text>
+    <text x="30" y="41" fill="#FF3152" font-size="15" letter-spacing="2">MAIN PROJECT</text>
     <text x="24" y="128" fill="#F4F4F5" font-size="91" letter-spacing="-5">NEXA</text>
-    <text x="31" y="158" fill="#bdb8bc" font-size="17">BOT MODULAR / WHATSAPP</text>
+    <text x="31" y="158" fill="#bdb8bc" font-size="17">MODULAR BOT / WHATSAPP</text>
     <text x="31" y="191" fill="#8c858e" font-size="13">NODE.JS · BAILEYS · FFMPEG</text>
     <rect x="393" y="50" width="284" height="48" fill="#0f1014" stroke="#3e383f"/>
     <rect x="393" y="118" width="284" height="48" fill="#0f1014" stroke="#3e383f"/>
     <rect x="408" y="68" width="10" height="10" fill="#22c55e"/>
     <rect x="408" y="136" width="10" height="10" fill="#E11D48"/>
-    <text x="431" y="80" fill="#f4f4f5" font-size="17">5.0.0 · ESTABLE</text>
-    <text x="431" y="148" fill="#f4f4f5" font-size="17">5.5.0 · EN DESARROLLO</text>
+    <text x="431" y="80" fill="#f4f4f5" font-size="17">5.0.0 · STABLE</text>
+    <text x="431" y="148" fill="#f4f4f5" font-size="17">5.5.0 · IN DEVELOPMENT</text>
   </g>
 </svg>
