@@ -89,20 +89,6 @@ fuente:  selección manual
 
 </details>
 
-### Mornye
-
-[Mornye](https://github.com/mornyeapp/Mornye) es un reproductor libre en Flutter + Rust, con biblioteca local, fuentes de red y extensiones. En Linux puedo elegir una pista a través de MPRIS / `playerctl` y publicar una captura de texto. No hay una transmisión desde mi biblioteca.
-
-<!-- MORNYE:START -->
-`MORNYE / SIN PUBLICAR`
-<!-- MORNYE:END -->
-
-### Spotify
-
-<!-- SPOTIFY:START -->
-`SPOTIFY / DESCONECTADO`
-<!-- SPOTIFY:END -->
-
 ---
 
 <p align="center">
