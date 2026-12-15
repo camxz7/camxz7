@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/camilo-reveal.svg" alt="Camilo" width="232" height="60"></p>
+<p align="center"><img src="assets/camilo-console.svg" alt="Camilo" width="232" height="60"></p>
 
 <p align="center">
   <img src="assets/fsociety-header.svg" alt="Camilo: terminal negra con máscara fsociety" width="1000">
