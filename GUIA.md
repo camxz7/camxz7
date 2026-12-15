@@ -16,7 +16,7 @@ El perfil ya está publicado en [camxz7](https://github.com/camxz7). Edita únic
 
 ## 2. Cambiar la canción
 
-En `README.md`, busca `## / audio`. Actualiza el texto alternativo de la portada y los datos de la pista en `assets/audio-deck-01.svg`. Para reemplazar el audio del reproductor, sigue los [pasos de la carpeta de audio](audio/README.md).
+En `README.md`, busca `## / audio`. Actualiza el título y los artistas. `assets/audio-deck-01.svg` es la plantilla de la portada que se anima dentro del nuevo adjunto. Para reemplazar el audio del reproductor, sigue los [pasos de la carpeta de audio](audio/README.md).
 
 ## 3. Ver en tema claro, oscuro y en móvil
 
