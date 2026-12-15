@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="234" viewBox="0 0 720 234" role="img" aria-labelledby="t d">
+<title id="t">Audio Log: La Oveja Negra Remix</title>
+<desc id="d">Tarjeta de audio de Camilo. Reboll333, Pirlo y High Galaxy Music. Original FLAC, 3 minutos y 38 segundos.</desc>
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#1D1921" stroke-width="1"/></pattern></defs>
+<rect x="1" y="1" width="718" height="232" rx="10" fill="#0A0A0D" stroke="#3B333C" stroke-width="2"/>
+<path d="M12 41h696" stroke="#312730"/>
+<path d="M14 49v170" stroke="#FC3658" stroke-width="2"/>
+<rect x="27" y="53" width="218" height="158" rx="5" fill="url(#grid)" stroke="#352830"/>
+<g fill="none" transform="translate(136 132)">
+ <circle r="63" fill="#101014" stroke="#FC3658" stroke-width="2" stroke-dasharray="292 104" transform="rotate(-78)"/>
+ <circle r="54" stroke="#352833"/><circle r="46" stroke="#4C2734" stroke-dasharray="210 79"/>
+ <circle r="36" stroke="#392F3B"/><circle r="27" fill="#29141E" stroke="#B63049"/>
+ <circle r="14" stroke="#FC3658" stroke-opacity=".8"/><circle r="4" fill="#FC3658"/>
+ <path d="M-77 0h14m126 0h14M0-73v10m0 126v10" stroke="#6B5862" stroke-width="1"/>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<text x="27" y="26" fill="#F4F4F5" font-size="14" font-weight="700">~/audio.log</text>
+<text x="690" y="26" text-anchor="end" fill="#AD9EA8" font-size="12" letter-spacing="2">CAMXZ7 / 01</text>
+<text x="276" y="72" fill="#FF5271" font-size="13" font-weight="700" letter-spacing="2">PISTA SELECCIONADA</text>
+<text x="274" y="110" fill="#F4F4F5" font-size="31" font-weight="700" letter-spacing="-1">LA OVEJA NEGRA REMIX</text>
+<text x="276" y="139" fill="#CBBFC9" font-size="14">Reboll333 / Pirlo / High Galaxy Music</text>
+<path d="M276 157h416M276 207h416" stroke="#312730" />
+<path d="M278 180.5v7" stroke="#FC3658" stroke-width="2"/><path d="M288 179v10" stroke="#FC3658" stroke-width="2"/><path d="M298 181v6" stroke="#FC3658" stroke-width="2"/><path d="M308 177.5v13" stroke="#FC3658" stroke-width="2"/><path d="M318 173v22" stroke="#FC3658" stroke-width="2"/><path d="M328 179v10" stroke="#FC3658" stroke-width="2"/><path d="M338 176v16" stroke="#FC3658" stroke-width="2"/><path d="M348 179.5v9" stroke="#FC3658" stroke-width="2"/><path d="M358 170.5v27" stroke="#FC3658" stroke-width="2"/><path d="M368 177v14" stroke="#FC3658" stroke-width="2"/><path d="M378 179.5v9" stroke="#FC3658" stroke-width="2"/><path d="M388 173.5v21" stroke="#FC3658" stroke-width="2"/><path d="M398 167v34" stroke="#FC3658" stroke-width="2"/><path d="M408 177v14" stroke="#FC3658" stroke-width="2"/><path d="M418 169.5v29" stroke="#FC3658" stroke-width="2"/><path d="M428 175v18" stroke="#FC3658" stroke-width="2"/><path d="M438 179.5v9" stroke="#FC3658" stroke-width="2"/><path d="M448 177.5v13" stroke="#FC3658" stroke-width="2"/><path d="M458 173v22" stroke="#FC3658" stroke-width="2"/><path d="M468 164.5v39" stroke="#FC3658" stroke-width="2"/><path d="M478 172v24" stroke="#FC3658" stroke-width="2"/><path d="M488 176.5v15" stroke="#FC3658" stroke-width="2"/><path d="M498 168v32" stroke="#FC3658" stroke-width="2"/><path d="M508 174v20" stroke="#FC3658" stroke-width="2"/><path d="M518 177.5v13" stroke="#5F2635" stroke-width="2"/><path d="M528 170v28" stroke="#5F2635" stroke-width="2"/><path d="M538 163v42" stroke="#5F2635" stroke-width="2"/><path d="M548 172v24" stroke="#5F2635" stroke-width="2"/><path d="M558 176v16" stroke="#5F2635" stroke-width="2"/><path d="M568 179.5v9" stroke="#5F2635" stroke-width="2"/><path d="M578 175.5v17" stroke="#5F2635" stroke-width="2"/><path d="M588 172.5v23" stroke="#5F2635" stroke-width="2"/><path d="M598 178v12" stroke="#5F2635" stroke-width="2"/><path d="M608 175v18" stroke="#5F2635" stroke-width="2"/><path d="M618 180.5v7" stroke="#5F2635" stroke-width="2"/><path d="M628 178.5v11" stroke="#5F2635" stroke-width="2"/><path d="M638 181v6" stroke="#5F2635" stroke-width="2"/><path d="M648 179.5v9" stroke="#5F2635" stroke-width="2"/><path d="M658 182v4" stroke="#5F2635" stroke-width="2"/><path d="M668 181v6" stroke="#5F2635" stroke-width="2"/>
+<circle cx="281" cy="220" r="3" fill="#37DC77"/>
+<text x="292" y="224" fill="#CBBFC9" font-size="11" letter-spacing="1">FUENTE: FLAC</text>
+<text x="690" y="224" text-anchor="end" fill="#CBBFC9" font-size="11" letter-spacing="1">03:38</text>
+</g>
+</svg>
