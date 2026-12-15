@@ -1,7 +1,7 @@
-<h1 align="center">camxz7</h1>
+<h1 align="center"><img src="assets/camilo-title.svg" alt="Camilo" width="196" height="52"></h1>
 
 <p align="center">
-  <img src="assets/fsociety-header.svg" alt="Camilo, camxz7: terminal negra con máscara fsociety" width="1000">
+  <img src="assets/fsociety-header.svg" alt="Camilo: terminal negra con máscara fsociety" width="1000">
 </p>
 
 <p align="center">
@@ -79,6 +79,8 @@ fuente:  selección manual
 ~~~
 
 [Escuchar en YouTube · video oficial](https://www.youtube.com/watch?v=ufPyKCENHYY)
+
+<!-- [Abrir MP3](https://raw.githubusercontent.com/camxz7/camxz7/main/audio/cancion.mp3) -->
 
 <details>
 <summary>Ver letra</summary>

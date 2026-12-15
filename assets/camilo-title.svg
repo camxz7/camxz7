@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="196" height="52" viewBox="0 0 196 52" role="img" aria-labelledby="name">
+  <title id="name">Camilo</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .name { animation: reveal .78s ease-out both; transform-origin: center; }
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <text class="name" x="98" y="40" text-anchor="middle" fill="#E11D48" font-family="monospace" font-size="46" font-weight="700">Camilo</text>
+</svg>

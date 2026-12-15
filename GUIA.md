@@ -10,6 +10,8 @@ El perfil ya está publicado en [camxz7](https://github.com/camxz7). Edita únic
 | `assets/fsociety-header.svg` | Encabezado en negro y rojo. SVG estático, sin recursos de terceros. |
 | `assets/fsociety-audio.svg` | Cabecera estática de audio. El nombre de la canción se edita solo en el README. |
 | `assets/nexa-showcase.svg` | Tarjeta central de NEXA. Los enlaces y el estado detallado de ambas versiones se editan en el README. |
+| `assets/camilo-title.svg` | Nombre visible con aparición suave; queda fijo si prefieres reducir el movimiento. |
+| `audio/` | Carpeta para tu MP3. Sigue los pasos de [audio/README.md](audio/README.md). |
 | `GUIA.md` | Estas instrucciones. |
 | `.github/workflows/spotify.yml` | Flujo manual de Spotify. Ya existe y no hay que tocarlo para editar la canción manual. |
 | `scripts/spotify-auth.mjs` y `scripts/profile-cards.mjs` | Autorización local de Spotify y generación opcional de las dos tarjetas musicales. |
@@ -71,7 +73,7 @@ Sustituye `mornye` por el identificador de Mornye que devuelva `playerctl` (el s
 
 1. Abre [Settings → Appearance](https://github.com/settings/appearance) y prueba **Light** y **Dark** por separado. Vuelve a [tu perfil](https://github.com/camxz7) tras cada cambio. GitHub controla el fondo alrededor del README; el fondo negro está dentro del SVG y se conserva en ambos temas.
 2. En el perfil, revisa que el encabezado cargue, que **Ver letra** abra y que el apartado **Ver stack completo** y los iconos se lean bien en la vista móvil. Comprueba que los dos enlaces de NEXA están marcados como privados.
-3. Los dos SVG son estáticos. Sus fondos negros se conservan aunque cambies el tema de GitHub.
+3. Las ilustraciones conservan su fondo negro al cambiar de tema. El título Camilo aparece suavemente y queda fijo con Reducir movimiento.
 4. Para revisar cambios en los scripts sin Spotify ni Mornye: `node --test scripts/profile-cards.test.mjs`. Un resultado local no confirma que una cuenta esté vinculada.
 
 Referencias: [README de perfil de GitHub](https://docs.github.com/en/account-and-profile/how-tos/profile-customization/managing-your-profile-readme), [Playerctl](https://github.com/altdesktop/playerctl) y [Mornye](https://github.com/mornyeapp/Mornye).

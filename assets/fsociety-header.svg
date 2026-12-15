@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="306" viewBox="0 0 1000 306" role="img" aria-labelledby="title">
-  <title id="title">camxz7: cartel noir inspirado en fsociety, con máscara de bigote y sombrero de copa</title>
+  <title id="title">Camilo: cartel noir inspirado en fsociety, con máscara de bigote y sombrero de copa</title>
   <defs>
     <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H4" stroke="#000" stroke-opacity=".28"/></pattern>
   </defs>
@@ -8,8 +8,8 @@
   <path d="M28 29H136M863 275H972" fill="none" stroke="#E11D48" stroke-width="2"/>
   <g font-family="monospace" font-weight="700">
     <text x="42" y="69" fill="#FF3152" font-size="20" letter-spacing="3">/ FSOCIETY</text>
-    <text x="40" y="169" fill="#F4F4F5" font-size="88" letter-spacing="-5">camxz7</text>
-    <text x="45" y="216" fill="#B8B7BE" font-size="21" letter-spacing="2">CAMILO / GNU·LINUX</text>
+    <text x="40" y="169" fill="#F4F4F5" font-size="88" letter-spacing="-5">Camilo</text>
+    <text x="45" y="216" fill="#B8B7BE" font-size="21" letter-spacing="2">DESARROLLO / GNU·LINUX</text>
     <text x="46" y="250" fill="#85838D" font-size="15" letter-spacing="2">CÓDIGO · SISTEMAS · AUTOMATIZACIÓN</text>
   </g>
   <g transform="translate(786 155)">
