@@ -75,10 +75,10 @@
 $ cat audio.log
 pista:   LA OVEJA NEGRA REMIX 🐑⚫️
 artista: Reboll333, Pirlo
-formato: FLAC
+fuente:  archivo del repositorio
 ~~~
 
-[Abrir canción (FLAC · 23,4 MiB)](https://raw.githubusercontent.com/camxz7/camxz7/main/audio/La%20Oveja%20Negra%20%28Remix%29%20-%20Pirlo%2C%20High%20Galaxy%20Music%2C%20Reboll333.flac)
+https://github.com/user-attachments/assets/ebb1a8d3-1def-4ab8-a378-966052103bd6
 
 ---
 
