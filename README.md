@@ -1,29 +1,33 @@
-# camxz7
+<h1 align="center">camxz7</h1>
 
-![camxz7: máscara con bigote y sombrero de copa, inspirada en fsociety](assets/fsociety-header.svg)
+<p align="center">
+  <img src="assets/fsociety-header.svg" alt="Camilo, camxz7: terminal negra con máscara fsociety" width="1000">
+</p>
 
-**Camilo · Desarrollo de software y automatización en GNU/Linux**
+<p align="center">
+  <strong>Camilo · Desarrollo de software y automatización</strong><br>
+  Trabajo en GNU/Linux. Construyo herramientas modulares para WhatsApp, audio y tareas repetitivas.
+</p>
 
-Construyo herramientas modulares para WhatsApp, audio y tareas repetitivas.
+<h2 align="center">Proyecto principal</h2>
 
-## `$ ls proyectos`
+<p align="center">
+  <img src="assets/nexa-showcase.svg" alt="NEXA · Bot modular para WhatsApp · Versiones 5.0.0 y 5.5.0" width="620">
+</p>
 
-**NEXA · Bot modular para WhatsApp**
+<p align="center">
+  <strong><a href="https://github.com/camxz7/NEXA-5.0.0">NEXA 5.0.0</a> · Estable</strong><br>
+  Moderación de grupos, multimedia y comandos de IA.
+</p>
 
-- **[5.0.0](https://github.com/camxz7/NEXA-5.0.0) · Estable**: moderación y administración de grupos, multimedia y comandos de IA.
-- **[5.5.0](https://github.com/camxz7/NEXA-5.5.0) · En desarrollo**: QR, encuestas nativas y juegos de grupo. Las llamadas siguen en piloto; no están integradas en el bot.
+<p align="center">
+  <strong><a href="https://github.com/camxz7/NEXA-5.5.0">NEXA 5.5.0</a> · En desarrollo</strong><br>
+  QR, encuestas nativas y juegos de grupo. Las llamadas siguen en piloto.
+</p>
 
-Los dos repositorios son privados.
+<p align="center"><sub>Los dos repositorios son privados.</sub></p>
 
-## `$ cat stack.txt`
-
-- **Lenguajes:** Python · JavaScript · Java · C++ · Bash
-- **Runtime, datos y APIs:** Node.js · JSON · APIs REST
-- **Sistemas y móvil:** GNU/Linux · Kali Linux · Termux · Android (APK) · iOS
-- **Editores e IDE:** Visual Studio Code · Android Studio
-- **WhatsApp y audio:** Baileys · FFmpeg · yt-dlp
-- **IA:** Groq · Gemini · Grok · GLM
-- **Control de versiones y despliegue:** Git · GitHub · Render · Vercel
+<h2 align="center">Stack y herramientas</h2>
 
 <p align="center">
   <img src="assets/stack/python.svg" alt="Python" title="Python" width="44" height="44">
@@ -42,9 +46,24 @@ Los dos repositorios son privados.
   <img src="assets/stack/github.svg" alt="GitHub" title="GitHub" width="44" height="44">
 </p>
 
-## `$ git activity`
+<details>
+<summary>Ver stack completo</summary>
 
-[![Serpiente verde recorriendo el calendario de contribuciones de camxz7](assets/contribution-snake.svg)](https://github.com/camxz7#contribution-graph)
+- **Lenguajes:** Python · JavaScript · Java · C++ · Bash
+- **Runtime, datos y APIs:** Node.js · JSON · APIs REST
+- **Sistemas y móvil:** GNU/Linux · Kali Linux · Termux · Android (APK) · iOS
+- **Editores e IDE:** Visual Studio Code · Android Studio
+- **WhatsApp y audio:** Baileys · FFmpeg · yt-dlp
+- **IA:** Groq · Gemini · Grok · GLM
+- **Control de versiones y despliegue:** Git · GitHub · Render · Vercel
+
+</details>
+
+<h2 align="center">Actividad</h2>
+
+<p align="center">
+  <img src="assets/contribution-snake.svg" alt="Serpiente verde recorriendo el calendario de contribuciones de camxz7" width="880">
+</p>
 
 ## / audio
 
@@ -86,4 +105,7 @@ fuente:  selección manual
 
 ---
 
-[Actividad pública](https://github.com/camxz7?tab=repositories) · [Guía de edición](GUIA.md)
+<p align="center">
+  <a href="https://github.com/camxz7?tab=repositories"><strong>Ver mis repositorios</strong></a> ·
+  <a href="GUIA.md">Guía de edición</a>
+</p>
