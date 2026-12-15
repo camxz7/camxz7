@@ -22,7 +22,7 @@
 
 <br>
 
-<h3 align="center">Tech Stack &amp; Tools</h3>
+<h3 align="center"><strong>Arsenal &amp; Tech Stack</strong></h3>
 
 <p align="center">
   <img src="assets/stack/python.svg" alt="Python" title="Python" width="44" height="44">
