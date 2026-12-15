@@ -46,8 +46,6 @@
   <img src="assets/stack/github.svg" alt="GitHub" title="GitHub" width="44" height="44">
 </p>
 
-<h2 align="center">Actividad</h2>
-
 <p align="center">
   <img src="assets/contribution-snake.svg" alt="Serpiente verde recorriendo el calendario de contribuciones de camxz7" width="880">
 </p>
