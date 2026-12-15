@@ -9,7 +9,11 @@
   I work on GNU/Linux and build modular tools for WhatsApp, audio, and repetitive tasks.
 </p>
 
-<h2 align="center">Main Project</h2>
+<h2 align="center">Main Project · NEXA</h2>
+
+<p align="center">
+  <a href="https://github.com/camxz7/NEXA-5.0.0"><img src="assets/nexa/icon.png" alt="Nexa icon: a pixel-art robot with a black hood and blue eyes" width="112" height="112"></a>
+</p>
 
 <p align="center">
   <img src="assets/nexa-showcase.svg" alt="NEXA · Modular WhatsApp bot · Versions 5.0.0 and 5.5.0" width="620">
@@ -26,6 +30,15 @@
 </p>
 
 <p align="center"><sub>Both repositories are private.</sub></p>
+
+<details>
+<summary>Meet the Nexa mascot</summary>
+
+<p align="center">
+  <img src="assets/nexa/mascot.png" alt="Nexa’s pixel-art mascot in nine poses and expressions" width="448">
+</p>
+
+</details>
 
 <h3 align="center">Tech Stack &amp; Tools</h3>
 
