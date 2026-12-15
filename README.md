@@ -78,14 +78,7 @@ artista: Reboll333, Pirlo
 formato: FLAC
 ~~~
 
-[Descargar FLAC (23,4 MiB)](https://raw.githubusercontent.com/camxz7/camxz7/main/audio/La%20Oveja%20Negra%20%28Remix%29%20-%20Pirlo%2C%20High%20Galaxy%20Music%2C%20Reboll333.flac) · [Ver el video oficial en YouTube](https://www.youtube.com/watch?v=ufPyKCENHYY)
-
-<details>
-<summary>Ver letra</summary>
-
-[Video con letra en YouTube](https://www.youtube.com/watch?v=NkX9-s_x9Uo) · Transcripción no oficial.
-
-</details>
+[Abrir canción (FLAC · 23,4 MiB)](https://raw.githubusercontent.com/camxz7/camxz7/main/audio/La%20Oveja%20Negra%20%28Remix%29%20-%20Pirlo%2C%20High%20Galaxy%20Music%2C%20Reboll333.flac)
 
 ---
 
