@@ -9,36 +9,16 @@
   I work on GNU/Linux and build modular tools for WhatsApp, audio, and repetitive tasks.
 </p>
 
-<h2 align="center">Main Project · NEXA</h2>
+<h2 align="center">Main Project</h2>
 
 <p align="center">
-  <a href="https://github.com/camxz7/NEXA-5.0.0"><img src="assets/nexa/icon.png" alt="Nexa icon: a pixel-art robot with a black hood and blue eyes" width="112" height="112"></a>
+  <a href="https://github.com/camxz7/NEXA-5.0.0"><img src="assets/nexa-project-card.svg" alt="Nexa, a modular WhatsApp bot with a blue-eyed pixel-art mascot" width="620"></a>
 </p>
 
 <p align="center">
-  <img src="assets/nexa-showcase.svg" alt="NEXA · Modular WhatsApp bot · Versions 5.0.0 and 5.5.0" width="620">
+  <strong>One bot for everyday WhatsApp groups.</strong><br>
+  Nexa helps moderate chats, automate routine tasks, and bring media and AI tools into the conversation.
 </p>
-
-<p align="center">
-  <strong><a href="https://github.com/camxz7/NEXA-5.0.0">NEXA 5.0.0</a> · Stable</strong><br>
-  Group moderation, media tools, and AI commands.
-</p>
-
-<p align="center">
-  <strong><a href="https://github.com/camxz7/NEXA-5.5.0">NEXA 5.5.0</a> · In Development</strong><br>
-  QR codes, native polls, and group games. Calling is still in pilot.
-</p>
-
-<p align="center"><sub>Both repositories are private.</sub></p>
-
-<details>
-<summary>Meet the Nexa mascot</summary>
-
-<p align="center">
-  <img src="assets/nexa/mascot.png" alt="Nexa’s pixel-art mascot in nine poses and expressions" width="448">
-</p>
-
-</details>
 
 <h3 align="center">Tech Stack &amp; Tools</h3>
 
