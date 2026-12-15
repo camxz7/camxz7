@@ -7,9 +7,9 @@ The profile is live at [camxz7](https://github.com/camxz7). Make profile edits i
 | File | What it controls |
 | --- | --- |
 | `README.md` | Intro, project links, stack icons, and spacing. Edit on `main` and check **Preview** before committing. |
-| `assets/fsociety-header.svg` | Black and red banner. This static SVG has no external dependencies. |
+| `assets/fsociety-camxz7.svg` | Black and red banner. This static SVG has no external dependencies. |
 | `assets/nexa-showcase.svg` | NEXA project card. The detailed version notes and links belong in the README. |
-| `assets/camilo-console.svg` | Animated green pixel lettering. It stays static when reduced motion is enabled. |
+| `assets/camxz7-decode.svg` | Blue pixel lettering with a terminal-style reveal. It stays static when reduced motion is enabled. |
 | `GUIA.md` | This guide. |
 
 ## Preview in light mode, dark mode, and on mobile

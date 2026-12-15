@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="91" viewBox="0 0 300 91" role="img" aria-labelledby="title">
+<title id="title">Camxz7</title>
+<style>
+.letter{fill:#519cff}.rain{opacity:0;fill:#2e74cf;font:700 11px monospace}
+@media(prefers-reduced-motion:no-preference){
+ .letter{animation:decode .56s steps(1,end) var(--lag) both}
+ .rain text{opacity:0;animation:scan .65s ease-out var(--lag) both}
+ .rain{opacity:1}
+}
+@keyframes decode{0%{opacity:0;transform:translateY(-7px)}27%{opacity:.42;transform:translate(3px,-5px);fill:#2b6cd1}52%{opacity:.76;transform:translate(-2px,1px);fill:#87bcff}65%{opacity:.38;transform:translate(1px,0)}100%{opacity:1;transform:translate(0)}}
+@keyframes scan{0%{opacity:0;transform:translateY(-10px)}25%{opacity:.65}75%{opacity:.22}100%{opacity:0;transform:translateY(35px)}}
+</style>
+<g class="rain" aria-hidden="true"><text x="13" y="22" style="--lag:0ms">1</text><text x="52" y="33" style="--lag:79ms">0</text><text x="91" y="44" style="--lag:158ms">01</text><text x="130" y="23" style="--lag:237ms">11</text><text x="169" y="34" style="--lag:316ms">0</text><text x="208" y="45" style="--lag:395ms">10</text><text x="247" y="24" style="--lag:74ms">01</text><text x="286" y="35" style="--lag:153ms">1</text></g>
+<g class="letter" style="--lag:0ms"><path d="M28 22h7v7h-7zM35 22h7v7h-7zM42 22h7v7h-7zM21 29h7v7h-7zM28 29h7v7h-7zM49 29h7v7h-7zM21 36h7v7h-7zM28 36h7v7h-7zM21 43h7v7h-7zM28 43h7v7h-7zM21 50h7v7h-7zM28 50h7v7h-7zM21 57h7v7h-7zM28 57h7v7h-7zM49 57h7v7h-7zM28 64h7v7h-7zM35 64h7v7h-7zM42 64h7v7h-7z"/></g>
+<g class="letter" style="--lag:115ms"><path d="M72 36h7v7h-7zM79 36h7v7h-7zM86 36h7v7h-7zM93 43h7v7h-7zM72 50h7v7h-7zM79 50h7v7h-7zM86 50h7v7h-7zM93 50h7v7h-7zM65 57h7v7h-7zM93 57h7v7h-7zM72 64h7v7h-7zM79 64h7v7h-7zM86 64h7v7h-7zM93 64h7v7h-7z"/></g>
+<g class="letter" style="--lag:230ms"><path d="M109 36h7v7h-7zM116 36h7v7h-7zM130 36h7v7h-7zM109 43h7v7h-7zM123 43h7v7h-7zM137 43h7v7h-7zM109 50h7v7h-7zM123 50h7v7h-7zM137 50h7v7h-7zM109 57h7v7h-7zM123 57h7v7h-7zM137 57h7v7h-7zM109 64h7v7h-7zM123 64h7v7h-7zM137 64h7v7h-7z"/></g>
+<g class="letter" style="--lag:345ms"><path d="M153 36h7v7h-7zM181 36h7v7h-7zM160 43h7v7h-7zM174 43h7v7h-7zM167 50h7v7h-7zM160 57h7v7h-7zM174 57h7v7h-7zM153 64h7v7h-7zM181 64h7v7h-7z"/></g>
+<g class="letter" style="--lag:460ms"><path d="M197 36h7v7h-7zM204 36h7v7h-7zM211 36h7v7h-7zM218 36h7v7h-7zM225 36h7v7h-7zM218 43h7v7h-7zM211 50h7v7h-7zM204 57h7v7h-7zM197 64h7v7h-7zM204 64h7v7h-7zM211 64h7v7h-7zM218 64h7v7h-7zM225 64h7v7h-7z"/></g>
+<g class="letter" style="--lag:575ms"><path d="M241 22h7v7h-7zM248 22h7v7h-7zM255 22h7v7h-7zM262 22h7v7h-7zM269 22h7v7h-7zM269 29h7v7h-7zM262 36h7v7h-7zM255 43h7v7h-7zM248 50h7v7h-7zM248 57h7v7h-7zM248 64h7v7h-7z"/></g>
+</svg>

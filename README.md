@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://github.com/camxz7"><img src="assets/camilo-console.svg" alt="Camilo" width="232" height="60"></a>
+  <a href="https://github.com/camxz7"><img src="assets/camxz7-decode.svg" alt="Camxz7" width="300" height="91"></a>
 </p>
 
 <p align="center">
-  <img src="assets/fsociety-header.svg" alt="Dark terminal artwork with an fsociety-inspired mask" width="760">
+  <img src="assets/fsociety-camxz7.svg" alt="Dark terminal artwork with an fsociety-inspired mask" width="760">
 </p>
 
 <p align="center">

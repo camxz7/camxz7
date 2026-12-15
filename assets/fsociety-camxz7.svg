@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="306" viewBox="0 0 1000 306" role="img" aria-labelledby="title">
+  <title id="title">Camxz7: fsociety-inspired noir poster with a mustached mask and top hat</title>
+  <defs>
+    <pattern id="scan" width="4" height="5" patternUnits="userSpaceOnUse"><path d="M0 4.5H4" stroke="#000" stroke-opacity=".28"/></pattern>
+  </defs>
+  <rect width="1000" height="306" fill="#050507"/>
+  <path d="M28 29H972M28 275H972" fill="none" stroke="#333137"/>
+  <path d="M28 29H136M863 275H972" fill="none" stroke="#E11D48" stroke-width="2"/>
+  <g font-family="monospace" font-weight="700">
+    <text x="42" y="69" fill="#FF3152" font-size="20" letter-spacing="3">/ FSOCIETY</text>
+    <text x="40" y="169" fill="#F4F4F5" font-size="88" letter-spacing="-5">Camxz7</text>
+    <text x="45" y="216" fill="#B8B7BE" font-size="21" letter-spacing="2">DEVELOPMENT / GNU·LINUX</text>
+    <text x="46" y="250" fill="#85838D" font-size="15" letter-spacing="2">CODE · SYSTEMS · AUTOMATION</text>
+  </g>
+  <g transform="translate(786 155)">
+    <circle r="113" fill="none" stroke="#461321" stroke-width="1.5"/>
+    <path d="M -93 -69 A116 116 0 0 1 42 -108 M 98 62 A116 116 0 0 1 -36 110" fill="none" stroke="#E11D48" stroke-width="5"/>
+    <path d="M -134 -55h42 M -147 -46h32 M -134 57h52 M 92 -55h42 M 115 48h34 M 83 58h51" fill="none" stroke="#4C454A"/>
+    <path d="M-76 -30 Q-75 -59 -48 -65 Q0 -76 48 -65 Q76 -57 76 -25 L70 29 Q64 63 36 85 Q17 100 0 105 Q-22 101 -40 85 Q-67 62 -73 25Z" fill="#E9E7E1"/>
+    <path d="M0 103Q52 92 70 29L75-29Q65-53 53-56L55 1Q66 11 63 29Q54 69 0 103Z" fill="#949096"/>
+    <path d="M-91 -57Q-79 -62 -58 -64L-63 -119Q0 -138 63 -119L58 -64Q83 -62 92 -55Q95 -47 80 -43Q0 -29 -80 -43Q-95 -47 -91 -57Z" fill="#141318" stroke="#53515A" stroke-width="2"/>
+    <path d="M-60 -76Q0 -64 60 -76L58 -64Q0 -52 -58 -64Z" fill="#BB1736"/>
+    <path d="M-59 -118Q0 -104 61 -118M-86 -50Q0 -36 87 -51" fill="none" stroke="#69666F" stroke-width="1.4"/>
+    <path d="M-60 -21Q-40 -40 -18 -19L-9 -8Q-39 -23 -60 -14Z M60 -21Q40 -40 18 -19L9 -8Q39 -23 60 -14Z" fill="#0A090B"/>
+    <path d="M-59 2Q-42 -20 -17 -2Q-27 -2 -35 8Q-48 8 -59 2Z M59 2Q42 -20 17 -2Q27 -2 35 8Q48 8 59 2Z" fill="#0A090B"/>
+    <path d="M-3 -8Q-5 7 -15 19Q-13 24 -6 25M3 -8Q5 7 15 19Q13 24 6 25" fill="none" stroke="#514B51" stroke-width="2"/>
+    <path d="M0 36Q-10 25 -23 33Q-48 48 -56 24Q-69 34 -62 53Q-54 72 -27 61Q-6 51 0 49Q6 51 27 61Q54 72 62 53Q69 34 56 24Q48 48 23 33Q10 25 0 36Z" fill="#09080A"/>
+    <path d="M-29 65Q0 82 30 64Q17 83 0 83Q-16 83 -29 65Z M-12 91Q0 88 12 91L0 101Z" fill="#181417"/>
+  </g>
+  <rect x="582" y="25" width="402" height="247" fill="url(#scan)"/>
+  <path d="M911 108h24m-14 83h30M594 218h37" stroke="#E11D48" stroke-opacity=".65"/>
+</svg>
