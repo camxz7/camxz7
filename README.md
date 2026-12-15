@@ -46,19 +46,6 @@
   <img src="assets/stack/github.svg" alt="GitHub" title="GitHub" width="44" height="44">
 </p>
 
-<details>
-<summary>Ver stack completo</summary>
-
-- **Lenguajes:** Python · JavaScript · Java · C++ · Bash
-- **Runtime, datos y APIs:** Node.js · JSON · APIs REST
-- **Sistemas y móvil:** GNU/Linux · Kali Linux · Termux · Android (APK) · iOS
-- **Editores e IDE:** Visual Studio Code · Android Studio
-- **WhatsApp y audio:** Baileys · FFmpeg · yt-dlp
-- **IA:** Groq · Gemini · Grok · GLM
-- **Control de versiones y despliegue:** Git · GitHub · Render · Vercel
-
-</details>
-
 <h2 align="center">Actividad</h2>
 
 <p align="center">
