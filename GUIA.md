@@ -10,7 +10,7 @@ El perfil ya está publicado en [camxz7](https://github.com/camxz7). Edita únic
 | `assets/fsociety-header.svg` | Encabezado en negro y rojo. SVG estático, sin recursos de terceros. |
 | `assets/fsociety-audio.svg` | Cabecera estática de audio. El nombre de la canción se edita solo en el README. |
 | `assets/nexa-showcase.svg` | Tarjeta central de NEXA. Los enlaces y el estado detallado de ambas versiones se editan en el README. |
-| `assets/camilo-title.svg` | Nombre verde con efecto de escritura de terminal; queda fijo con Reducir movimiento. |
+| `assets/camilo-title.svg` | Nombre verde sin fondo, con aparición progresiva; queda fijo con Reducir movimiento. |
 | `audio/` | Carpeta para tu MP3. Sigue los pasos de [audio/README.md](audio/README.md). |
 | `GUIA.md` | Estas instrucciones. |
 
