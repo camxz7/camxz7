@@ -27,7 +27,7 @@
 
 <p align="center"><sub>Both repositories are private.</sub></p>
 
-<h2 align="center">Tech Stack &amp; Tools</h2>
+<h3 align="center">Tech Stack &amp; Tools</h3>
 
 <p align="center">
   <img src="assets/stack/python.svg" alt="Python" title="Python" width="44" height="44">
@@ -44,11 +44,11 @@
   <img src="assets/stack/nodejs.svg" alt="Node.js" title="Node.js" width="44" height="44">
   <img src="assets/stack/git.svg" alt="Git" title="Git" width="44" height="44">
   <img src="assets/stack/github.svg" alt="GitHub" title="GitHub" width="44" height="44">
-  <br><br>
+  <br><br><br><br>
   <img src="assets/contribution-snake.svg" alt="Green snake moving across camxz7’s contribution calendar" width="880">
 </p>
 
----
+<br>
 
 <p align="center">
   <a href="https://github.com/camxz7?tab=repositories"><strong>Browse My Repositories</strong></a> ·
