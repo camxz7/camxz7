@@ -1,14 +1,9 @@
-# Subir el MP3 del perfil
+# Audio del perfil
 
-Este repositorio es público. Sube solo un archivo propio o uno que tengas permiso para redistribuir. Si no tienes ese permiso, deja el enlace al video oficial que ya aparece en el perfil.
+La pista actual es **La Oveja Negra (Remix)**. El archivo del repositorio está en **FLAC**, sin conversión a MP3: [Descargar FLAC (23,4 MiB)](https://raw.githubusercontent.com/camxz7/camxz7/main/audio/La%20Oveja%20Negra%20%28Remix%29%20-%20Pirlo%2C%20High%20Galaxy%20Music%2C%20Reboll333.flac). El [README del perfil](../README.md#-audio) conserva también el video oficial y el enlace a la letra.
 
-1. Abre [la carpeta de audio](https://github.com/camxz7/camxz7/tree/main/audio) y elige **Add file → Upload files**. Sube tu MP3 con el nombre exacto `cancion.mp3` y guarda en `main`. La [subida por navegador](https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository) admite hasta 25 MiB por archivo.
-2. En el [README del perfil](https://github.com/camxz7/camxz7/edit/main/README.md), busca `<!-- [Abrir MP3]` y quita `<!--` y `-->` de esa línea. Debe quedar así:
+## Cambiar la pista
 
-   ```markdown
-   [Abrir MP3](https://raw.githubusercontent.com/camxz7/camxz7/main/audio/cancion.mp3)
-   ```
-
-3. Guarda el README y comprueba el enlace desde [el perfil](https://github.com/camxz7). Según el navegador, el MP3 se abrirá en otra pestaña o se descargará. El README no incluye un reproductor ni inicia reproducción automática.
-
-Para cambiar la pista, reemplaza `audio/cancion.mp3` y actualiza el título y el artista en `audio.log`.
+1. En esta carpeta, usa **Add file → Upload files** para subir un MP3 o FLAC que tengas permiso para compartir. El repositorio es público. Si vas a elegir otro nombre, uno corto y sin espacios facilita el enlace.
+2. Edita el [README del perfil](../README.md): cambia el título, el artista y el formato en `audio.log`. Sustituye los enlaces de descarga y del video por los de la pista nueva; revisa también **Ver letra**.
+3. Comprueba el enlace desde [el perfil](https://github.com/camxz7). Según el navegador, el archivo se abre o se descarga. La reproducción no arranca dentro del README.
