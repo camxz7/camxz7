@@ -67,18 +67,24 @@
 
 ## / audio
 
-![audio.log: casete en negro y rojo, lado A](assets/fsociety-audio.svg)
+<table>
+<thead>
+<tr><th align="left"><code>audio.log / pista 01</code></th></tr>
+</thead>
+<tbody>
+<tr><td>
 
-### Pista seleccionada
-
-~~~text
-$ cat audio.log
-pista:   LA OVEJA NEGRA REMIX 🐑⚫️
-artista: Reboll333, Pirlo
-fuente:  archivo del repositorio
-~~~
+**LA OVEJA NEGRA REMIX**  
+Reboll333 · Pirlo · High Galaxy Music  
+`Original: FLAC` · `3:38`
 
 https://github.com/user-attachments/assets/ebb1a8d3-1def-4ab8-a378-966052103bd6
+
+<sub>Pulsa Play para escuchar aquí. GitHub usa una copia con portada para el reproductor; el FLAC original no se modificó.</sub>
+
+</td></tr>
+</tbody>
+</table>
 
 ---
 
