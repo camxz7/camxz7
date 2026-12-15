@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="29" viewBox="0 0 220 29" role="img" aria-label="Browse my repositories">
+<title>Browse my repositories</title><path fill="#343943" d="M0 0h106v29H0z"/><path fill="#57D1F4" d="M106 0h114v29H106z"/>
+<g fill="none" stroke="#F5F6F8" stroke-width="1.4" stroke-linecap="round"><path d="M11 20V8m0 8 7-5"/><circle cx="11" cy="7" r="1.5" fill="#343943"/><circle cx="11" cy="21" r="1.5" fill="#343943"/><circle cx="19" cy="10" r="1.5" fill="#343943"/></g>
+<g font-family="ui-monospace,Consolas,monospace" font-size="10" font-weight="700" letter-spacing="1.1" dominant-baseline="central" text-anchor="middle">
+<text x="64" y="14.5" fill="#F5F6F8">BROWSE MY</text><text x="163" y="14.5" fill="#101218">REPOSITORIES</text></g>
+</svg>
