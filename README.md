@@ -1,24 +1,26 @@
-<p align="center"><img src="assets/camilo-console.svg" alt="Camilo" width="232" height="60"></p>
-
 <p align="center">
-  <img src="assets/fsociety-header.svg" alt="Camilo: dark terminal with an fsociety-inspired mask" width="1000">
+  <a href="https://github.com/camxz7"><img src="assets/camilo-console.svg" alt="Camilo" width="232" height="60"></a>
 </p>
 
 <p align="center">
-  <strong>Camilo · Software Development &amp; Automation</strong><br>
-  I work on GNU/Linux and build modular tools for WhatsApp, audio, and repetitive tasks.
-</p>
-
-<h2 align="center">Main Project</h2>
-
-<p align="center">
-  <a href="https://github.com/camxz7/NEXA-5.0.0"><img src="assets/nexa-project-card.svg" alt="Nexa, a modular WhatsApp bot with a blue-eyed pixel-art mascot" width="620"></a>
+  <img src="assets/fsociety-header.svg" alt="Dark terminal artwork with an fsociety-inspired mask" width="760">
 </p>
 
 <p align="center">
-  <strong>One bot for everyday WhatsApp groups.</strong><br>
-  Nexa helps moderate chats, automate routine tasks, and bring media and AI tools into the conversation.
+  I build automation tools on <strong>GNU/Linux</strong>, mostly for WhatsApp and the command line.
 </p>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/camxz7/NEXA-5.0.0"><img src="assets/nexa-project-card.svg" alt="Nexa, a modular WhatsApp bot with a blue-eyed pixel-art mascot" width="510"></a>
+</p>
+
+<p align="center">
+  <strong>Nexa</strong> is a modular WhatsApp bot for group moderation, media, and AI commands.
+</p>
+
+<br>
 
 <h3 align="center">Tech Stack &amp; Tools</h3>
 
