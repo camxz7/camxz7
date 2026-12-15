@@ -65,22 +65,6 @@
   <img src="assets/contribution-snake.svg" alt="Serpiente verde recorriendo el calendario de contribuciones de camxz7" width="880">
 </p>
 
-## / audio
-
-<table>
-<tbody>
-<tr><td>
-
-**LA OVEJA NEGRA REMIX** · Reboll333 / Pirlo / High Galaxy Music
-
-https://github.com/user-attachments/assets/47e581a6-ed96-4d50-9ffb-c818fbbd8421
-
-<sub>Pulsa Play para escuchar y ver la animación. Si el altavoz está tachado, actívalo.</sub>
-
-</td></tr>
-</tbody>
-</table>
-
 ---
 
 <p align="center">
